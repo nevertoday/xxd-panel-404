@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 404｜Pop Letter Blocks: keeps the photograph above and turns the lower half into a pop letter-block collage on white, distilling the key object into one geometric silhouette built from tilted, offset blocks along its outer contour. Each character fills a hard-edge flat-colour block with reversed white type, thick outlines and varied angles so the lettering is the contour, using a bright complementary clash from the photo's two vivid hues. Large blocks weight one side against small vertical type on the other, centred with blank margins and no decoration; text pairs an inner-voice line and place name with a small stall-tag English phrase. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-404 or asks for pop letter blocks, a typographic silhouette or a street-pop collage from a photo.",
+  "short_description": "波普字块：把照片核心物件概括成几何大形，用撞色斜叠字块沿轮廓拼出波普拼贴",
+  "zh-CN": {
+    "name": "波普字块",
+    "tagline": "把照片核心物件化作几何大形，用撞色斜叠字块沿外轮廓拼出轻快波普画面。",
+    "look": "上半保留原照片的真实摄影风貌，下半在洁白底色上呈现波普字块成形拼贴，将照片里的核心物件概括成一个几何大形。字块沿外轮廓排成，一字一块、角度各异，采用硬边平涂、反白字、外扩粗描边与倾斜错位叠压，让字群本身成为轮廓线；色相取自照片最鲜明的一对颜色，高调高纯、鲜亮明朗，以强对比互补撞色传达雀跃轻快的感觉。构图以外轮廓为放射骨架，最大字块压在一侧作为重心，对侧以竖排小字配重成非对称均衡，整组图文占据下半中央大半，左右留白且不添加额外装饰。文字是一句取自照片动作或地点的心声加一个地名，不写感悟，语种不限，用中文时一律用简体，一旁并排一个小号英文短语作陪衬，像街头摊位价签上的字。",
+    "traits": [
+      "洁白底色与撞色平涂",
+      "沿轮廓排布的斜叠字块",
+      "反白字与外扩粗描边",
+      "一字一块与非对称配重",
+      "街头摊位价签式排字"
+    ],
+    "good": [
+      "外轮廓清晰、能概括成几何大形的单个物件或主体：一辆自行车、一只猫、一杯咖啡、一朵花",
+      "自带鲜明色彩或明确冷暖对比的照片：彩色门窗、鲜艳水果、亮色穿搭",
+      "能读出动作或地点线索的生活与旅行场景：山湖风景、窗边动物、街头骑行"
+    ],
+    "poor": [
+      "主体过多、轮廓交错难分，无法收拢成一个大形的拥挤场面",
+      "需要保留细腻写实质感、柔和渐变或低饱和安静氛围的照片",
+      "想写长段抒情感悟、完全不要文字，或希望加上繁复装饰元素的需求"
+    ]
+  },
+  "en": {
+    "name": "Pop Letter Blocks",
+    "tagline": "Turns the photo's key object into a bold silhouette built from tilted, clashing-colour letter blocks.",
+    "look": "The upper half keeps the photograph's true photographic look, while the lower half places a pop letter-block shape collage on a clean white ground, distilling the key object into one bold geometric silhouette. Tilted, offset blocks line the outer contour, one character per block at varied angles, using hard-edge flat colour, reversed white lettering and thick outer outlines so the lettering itself forms the contour line; hues come from the photo's two most vivid colours, pushed into a high-key, saturated, bright complementary clash with a lively, sunny mood. The outer contour acts as a radiating skeleton, with the largest blocks weighting one side against small vertical lettering on the other for asymmetric balance, filling most of the centre with empty space left and right and no added decoration. The lettering pairs a line of inner voice with a place name drawn from an action or place in the photo—no reflections—in any language, with Chinese in simplified characters when used, accompanied by one small English phrase styled like lettering on a stall price tag.",
+    "traits": [
+      "Clean white ground with clashing flat colour",
+      "Contour-hugging tilted letter blocks",
+      "Reversed white type and thick outlines",
+      "Asymmetric block-and-vertical balance",
+      "Stall price-tag street-pop lettering"
+    ],
+    "good": [
+      "A single object or subject with a clear silhouette that simplifies cleanly: a bicycle, a cat, a coffee cup, a flower",
+      "Photos with vivid hues or bold colour pairs: bright doors, fresh fruit, colourful outfits",
+      "Everyday or travel shots with a clear action or place cue: a mountain lake, a cat by a window, a street ride"
+    ],
+    "poor": [
+      "Crowded scenes with overlapping forms that cannot be reduced to one clear silhouette",
+      "Photos that depend on delicate realism, soft gradients or a quiet, muted mood",
+      "Requests for long reflective captions, no text at all, or added decorative flourishes"
+    ]
+  },
+  "ja": {
+    "name": "ポップ文字ブロック",
+    "tagline": "写真の主役を幾何学的な大きな形にまとめ、鮮やかな対比色の文字ブロックで輪郭を組み立てます。",
+    "look": "上半分は写真の自然な写りをそのまま残し、下半分は真っ白な地に、写真の中心となる対象を一つの幾何学的な大形へと要約したポップな文字ブロックのコラージュを展開します。輪郭に沿って一文字ごとのブロックを角度を変えて斜めにずらし重ね、硬質なベタ塗り、白抜き文字、太い外枠で文字群そのものを輪郭線にし、写真で最も鮮やかな一対の色を高彩度で明るい補色の対比に仕上げて弾むように晴れやかな空気をつくります。外郭を放射状の骨組みとして最大の文字ブロックを片側の重心に置き、反対側の小さな縦組み文字で非対称の均衡を取って中央の大半を占め、左右に余白を残して余計な装飾は加えません。文字は写真内の動きや場所に基づく心の声の一言と地名で、感想は添えず、言語は自由で中国語を使う場合は簡体字に統一し、屋台の値札のような小さな英語フレーズを並べて軽快なストリート調にまとめます。",
+    "traits": [
+      "白地と高彩度の補色ベタ塗り",
+      "輪郭に沿う斜め重ねの文字ブロック",
+      "白抜き文字と太い外枠",
+      "大ブロックと縦書き小字の非対称均衡",
+      "屋台の値札ふうのストリート文字組み"
+    ],
+    "good": [
+      "輪郭が明快で大きな形にまとめやすい単体：自転車、猫、コーヒーカップ、花",
+      "鮮やかな色やはっきりした配色のある写真：カラフルな扉、果物、明るい装い",
+      "動きや場所が伝わる日常・旅の場面：山と湖、窓辺の猫、街角の自転車"
+    ],
+    "poor": [
+      "対象が多く重なり合い、一つの輪郭に絞り込めない混雑した場面",
+      "繊細な写実表現、柔らかなグラデーション、落ち着いた低彩度を求める写真",
+      "長い感想文を入れたい場合、文字なしにしたい場合、装飾を増やしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "팝 글자 블록",
+    "tagline": "사진의 핵심 대상을 굵은 기하학 형태로 줄여 보색 글자 블록을 윤곽 따라 경쾌하게 엮습니다.",
+    "look": "위쪽 절반은 원래 사진의 사실적인 촬영 느낌을 유지하고, 아래쪽 절반은 깨끗한 흰 바탕 위에 사진의 핵심 대상을 하나의 굵은 기하학 형태로 요약한 팝 글자 블록 콜라주를 펼칩니다. 외곽선을 따라 한 글자씩 블록으로 만들어 제각각 기울이고 어긋나게 겹쳐 놓으며, 단단한 평면 채색과 흰색 반전 글자, 굵은 외곽선으로 글자 무리 자체가 윤곽선이 되게 하고, 사진에서 가장 선명한 두 색을 밝고 채도 높은 강렬한 보색 대비로 끌어올려 경쾌하고 화창한 기분을 전합니다. 바깥 윤곽을 방사형 뼈대로 삼아 가장 큰 글자 블록을 한쪽 무게중심으로 두고 반대편의 작은 세로 글자로 비대칭 균형을 맞추며, 전체 덩어리가 아래쪽 가운데 대부분을 차지하되 좌우 여백을 비우고 장식은 덧붙이지 않습니다. 글자는 사진 속 동작이나 장소에서 끌어온 속마음 한 줄과 지명으로 감상은 쓰지 않으며, 언어 제한 없이 중국어를 쓸 때는 간체자로 통일하고 노점 가격표 글씨 같은 작은 영어 구절을 나란히 곁들입니다.",
+    "traits": [
+      "흰 바탕과 선명한 보색 평면 채색",
+      "윤곽을 따라 기울여 겹친 글자 블록",
+      "흰색 반전 글자와 굵은 외곽선",
+      "큰 블록과 세로 소자의 비대칭 균형",
+      "노점 가격표 느낌의 스트리트 팝 타이포"
+    ],
+    "good": [
+      "윤곽이 뚜렷해 큰 형태로 단순화하기 좋은 단일 대상: 자전거, 고양이, 커피잔, 꽃",
+      "선명한 색이나 뚜렷한 색 대비가 살아 있는 사진: 알록달록한 문, 과일, 화사한 옷차림",
+      "동작이나 장소가 읽히는 일상과 여행 장면: 산과 호수, 창가의 고양이, 거리 자전거"
+    ],
+    "poor": [
+      "대상이 많고 겹쳐 하나의 큰 윤곽으로 모으기 어려운 복잡한 장면",
+      "섬세한 사실 묘사, 부드러운 그라데이션, 차분한 저채도 분위기가 중요한 사진",
+      "긴 감상문을 넣거나 글자를 아예 빼고 싶거나 장식 요소를 덧붙이고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "كتل حروف البوب",
+    "tagline": "يختزل العنصر الأساسي في الصورة إلى شكل هندسي جريء تبنيه كتل حروف مائلة بألوان متقابلة زاهية.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي الأصلي للصورة، بينما يعرض النصف السفلي على أرضية بيضاء نقية كولاجاً من كتل الحروف بأسلوب البوب، يختزل العنصر المحوري إلى شكل هندسي واحد جريء. وتصطف الكتل على امتداد المحيط الخارجي، حرف في كل كتلة وبزوايا متفاوتة مائلة ومتداخلة، بتلوين مسطّح حاد الحواف وحروف بيضاء معكوسة وخطوط خارجية سميكة تجعل الحروف نفسها خط المحيط؛ وتُستمد الألوان من أشد لونين حيوية في الصورة في تضاد تكميلي ساطع وعالي التشبع يمنح شعوراً مرحاً ومشرقاً. ويشكّل المحيط الخارجي هيكلاً إشعاعياً تستقر على أحد جانبيه أكبر الكتل لتمثل الثقل البصري، وتقابلها كتابة عمودية صغيرة على الجانب الآخر لتحقيق توازن غير متماثل يشغل معظم وسط النصف السفلي مع فراغ على اليمين واليسار ومن دون أي زخارف مضافة. أما النص فيجمع بين عبارة صوت داخلي واسم مكان مأخوذين من حركة أو موقع في الصورة بلا تأملات، بأي لغة مع كتابة الصينية بالحروف المبسطة عند استخدامها، وتجاوره عبارة إنجليزية صغيرة تشبه كتابة بطاقات الأسعار في الأكشاك.",
+    "traits": [
+      "أرضية بيضاء وتضاد لوني مسطّح زاهٍ",
+      "كتل حروف مائلة ومتداخلة على المحيط",
+      "حروف بيضاء معكوسة وحدود خارجية سميكة",
+      "توازن غير متماثل مع كتابة عمودية صغيرة",
+      "طباعة شعبية مرحة بطابع بطاقات الأكشاك"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يسهل اختزاله في شكل هندسي: دراجة أو قطة أو فنجان قهوة أو زهرة",
+      "صور ذات ألوان زاهية أو تضاد لوني واضح: أبواب ملونة أو فاكهة طازجة أو ملابس ساطعة",
+      "مشاهد يومية أو سياحية تحمل دلالة حركة أو مكان: بحيرة وجبل أو قطة عند نافذة أو نزهة بدراجة"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر متداخلة يصعب جمعها في محيط واحد واضح",
+      "صور تعتمد على تفاصيل واقعية دقيقة أو تدرجات ناعمة أو أجواء هادئة منخفضة التشبع",
+      "الرغبة في نصوص تأملية طويلة أو الاستغناء الكامل عن الكتابة أو إضافة زخارف جانبية"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 404"
+  short_description: "波普字块：把照片核心物件概括成几何大形，用撞色斜叠字块沿轮廓拼出波普拼贴"
+  default_prompt: "Use $xxd-panel-404 to turn my photo into Pop Letter Blocks artwork."
